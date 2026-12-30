@@ -1,0 +1,14 @@
+Weighted annual constraints through total multiplier degree 1
+Direct integrated moment 2 passes
+Direct integrated moment 4 passes
+Direct integrated moment 6 passes
+Direct integrated moment 8 passes
+Direct integrated moment 10 passes
+Direct integrated moment 12 passes
+Direct integrated moment 14 passes
+Direct integrated moment 16 passes
+Direct integrated moment 18 passes
+Rejected mutations 22
+Exact cone derivatives 196 and direct speed tests through order six
+Six sphere kernel checks passed
+Points in the two-sided region 832

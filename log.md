@@ -1,0 +1,12 @@
+# Research record
+
+30 December 2026 UTC. OpenAI Codex (gpt-6.3-astra high) assisted with research, calculations, code, checks and writing. The selected timestamped excerpts omit unrelated activity and local identifiers. They include exploratory material, so the notation, title and diagnostics may differ from the final versions.
+
+* 02:01–02:03. Searched Physics Commons and read the related proposal on daily modulation and the first differing speed moment. Examined the geometry of the collapsing surface, weighted projections on the annual circle and a construction using the wave operator after the squared speed becomes a coordinate.
+* 02:03–02:06. Checked the observation law, spherical means, Fourier extrapolation and smoothing sources. A new OpenAlex search was rate limited. Used retained search results and the relevant paper texts, and checked the current submission form. The literature comparison is limited to the sources checked.
+* 02:06–02:08. Wrote the problem, moment estimates and conditional coupling argument. The radial polynomial extension uses both signs of the annual velocity. The coupling keeps the first conditional moments, which reduces the upper constant.
+* 02:08–02:10. Checked the limit for fixed nonintegral exponents and the support-preserving approximation. Established a joint lower estimate by controlling the derivatives and the transport distance of opposite signs of a differentiated bump. Checked the degree after the quadratic substitution, boundary vanishing and uniformity in the speed threshold.
+* 02:10–02:12. Implemented the integer polynomial test and independent checks. All 22 changed candidates were rejected. Tested the constraints by differentiating on a rational parametrization of the cone and applying the operator directly to weighted speed powers. Checked the sphere kernels separately by quadrature and a matrix eigenvalue. Wrote the proof of the divisibility criterion and checked the scope of the finite atomic obstruction.
+* 02:12–02:15. Reviewed page layout and drew two sections of the measured set. Integrated the differentiated cube polynomials directly for three horizontal boosts through order nine in the wave operator. Repeated all checks and the build in a fresh copy. The output, illustration and extracted text agreed.
+
+These are checks of the partial results. The existence of a common leading constant for all joint limits remains open.
